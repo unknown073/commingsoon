@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanha Wear – Divine Fashion Inspired by Kanha | Coming Soon</title>
+    <meta name="description" content="Kanha Wear - Premium Krishna inspired clothes and accessories. Divine fashion meets modern design. Coming soon to kanhawear.in" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Prevent right click
+      document.oncontextmenu = () => {
+        alert("Content is protected");
+        return false;
+      };
+
+      document.onkeydown = (e) => {
+        // Prevent F12 key
+        if (e.key === "F12") {
+          alert("Content is protected");
+          return false;
+        }
+
+        // Prevent showing page source by Ctrl + U
+        if (e.ctrlKey && e.key === "u") {
+          alert("Content is protected");
+          return false;
+        }
+
+        // Prevent copying anything from the page by Ctrl + C
+        if (e.ctrlKey && e.key === "c") {
+          alert("Content is protected");
+          return false;
+        }
+
+        // Prevent paste anything from other sources by Ctrl + V
+        if (e.ctrlKey && e.key === "v") {
+          alert("Content is protected");
+          return false;
+        }
+      };
+    </script>
+  </body>
+</html>
